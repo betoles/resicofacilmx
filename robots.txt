@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /privacy_policy.html
+Allow: /terms_of_service.html
+Allow: /data_deletion.html
+Allow: /support.html
+Allow: /politicas.html
+Allow: /icons/

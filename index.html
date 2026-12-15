@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Legal Público y Transparencia — RESICO Fácil Mx (Huawei AppGallery)</title>
+  <meta name="description" content="Portal oficial público de privacidad, términos y condiciones, eliminación de datos y soporte técnico de RESICO Fácil Mx (mx.resicofacil.app) para revisión y usuarios de Huawei AppGallery." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon-master.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <style>
+    :root {
+      --bg-base: #04120B;
+      --bg-secondary: #071E14;
+      --card-bg: rgba(6, 34, 24, 0.82);
+      --card-border: rgba(52, 211, 153, 0.24);
+      --accent-emerald: #34D399;
+      --accent-sapphire: #38BDF8;
+      --accent-amber: #FBBF24;
+      --text-main: #F1F5F9;
+      --text-sub: #CBD5E1;
+      --text-muted: #94A3B8;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-base);
+      background-image:
+        radial-gradient(circle at 12% 15%, rgba(16, 185, 129, 0.16) 0%, transparent 42%),
+        radial-gradient(circle at 88% 82%, rgba(56, 189, 248, 0.14) 0%, transparent 45%),
+        linear-gradient(180deg, #04120B 0%, #061A14 55%, #071928 100%);
+      background-attachment: fixed;
+      color: var(--text-main);
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(4, 18, 11, 0.88);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    .header-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1.5px solid rgba(56, 189, 248, 0.45);
+      box-shadow: 0 0 16px rgba(56, 189, 248, 0.25);
+      background: #0B2545;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: -0.3px;
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 0.74rem;
+      color: var(--accent-emerald);
+      font-weight: 700;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .badge-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 9999px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .pill-hms {
+      background: rgba(56, 189, 248, 0.15);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: var(--accent-sapphire);
+    }
+
+    .pill-zk {
+      background: rgba(52, 211, 153, 0.15);
+      border: 1px solid rgba(52, 211, 153, 0.4);
+      color: var(--accent-emerald);
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    .hero-panel {
+      background: var(--card-bg);
+      border: 1.5px solid var(--card-border);
+      border-top: 1.5px solid rgba(56, 189, 248, 0.45);
+      border-radius: 22px;
+      padding: 30px 32px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6), 0 0 36px rgba(16, 185, 129, 0.09);
+      margin-bottom: 22px;
+    }
+
+    .hero-panel h1 {
+      font-size: 1.95rem;
+      font-weight: 900;
+      color: #FFFFFF;
+      letter-spacing: -0.5px;
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+
+    .hero-panel p {
+      font-size: 0.96rem;
+      color: var(--text-sub);
+      max-width: 840px;
+    }
+
+    .disclaimer-box {
+      background: rgba(245, 158, 11, 0.09);
+      border: 1.5px solid rgba(251, 191, 36, 0.38);
+      border-left: 5px solid var(--accent-amber);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 26px;
+    }
+
+    .disclaimer-title {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--accent-amber);
+      font-weight: 800;
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+
+    .disclaimer-text {
+      font-size: 0.9rem;
+      color: #F8FAFC;
+      line-height: 1.65;
+    }
+
+    .disclaimer-text a {
+      color: var(--accent-amber);
+      text-decoration: underline;
+      font-weight: 700;
+    }
+
+    .section-heading {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin: 8px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .docs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .doc-card {
+      background: var(--card-bg);
+      border: 1.5px solid rgba(52, 211, 153, 0.2);
+      border-radius: 18px;
+      padding: 22px;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .doc-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent-sapphire);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6), 0 0 24px rgba(56, 189, 248, 0.14);
+    }
+
+    .doc-tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 3px 9px;
+      border-radius: 8px;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent-sapphire);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      margin-bottom: 8px;
+    }
+
+    .doc-tag.emerald {
+      background: rgba(52, 211, 153, 0.14);
+      color: var(--accent-emerald);
+      border-color: rgba(52, 211, 153, 0.3);
+    }
+
+    .doc-card h2 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+
+    .doc-card p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .doc-cta {
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: var(--accent-emerald);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .transparency-card {
+      background: rgba(5, 26, 19, 0.88);
+      border: 1.5px solid rgba(56, 189, 248, 0.25);
+      border-radius: 20px;
+      padding: 26px 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .spec-item {
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .spec-label {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--accent-sapphire);
+      margin-bottom: 4px;
+    }
+
+    .spec-value {
+      font-size: 0.88rem;
+      color: #F8FAFC;
+      line-height: 1.5;
+    }
+
+    .spec-value code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background: rgba(56, 189, 248, 0.14);
+      color: #BAE6FD;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 0.82rem;
+    }
+
+    footer {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 24px 20px 40px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    footer a {
+      color: var(--accent-emerald);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    @media (max-width: 640px) {
+      .hero-panel {
+        padding: 22px 18px;
+      }
+      .hero-panel h1 {
+        font-size: 1.45rem;
+      }
+      .transparency-card {
+        padding: 20px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="./index.html" class="brand">
+        <img
+          src="./icons/logo-brand.png"
+          alt="Logo RESICO Fácil Mx"
+          class="brand-logo"
+          onerror="this.onerror=null;this.src='./icons/icon-master.svg';"
+        />
+        <div>
+          <div class="brand-title">RESICO Fácil Mx</div>
+          <div class="brand-sub">mx.resicofacil.app • Portal Legal Público</div>
+        </div>
+      </a>
+
+      <div class="badge-row">
+        <span class="pill pill-hms">Huawei AppGallery (HMS Core)</span>
+        <span class="pill pill-zk">100% Zero-Knowledge • Local</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero-panel">
+      <h1>Documentación Legal Pública y Transparencia</h1>
+      <p>
+        Centro público oficial de políticas, términos de uso, procedimiento de eliminación de datos y soporte técnico de
+        <strong>RESICO Fácil Mx</strong> (identificador de paquete <code>mx.resicofacil.app</code>), disponible sin registro ni inicio de sesión para usuarios y equipos de revisión de <strong>Huawei AppGallery Connect</strong>.
+      </p>
+    </section>
+
+    <aside class="disclaimer-box" role="alert">
+      <div class="disclaimer-title">
+        <span>⚠️ Declaración Obligatoria de Deslinde Gubernamental</span>
+      </div>
+      <div class="disclaimer-text">
+        <strong>RESICO Fácil Mx (mx.resicofacil.app)</strong> es una herramienta tecnológica auxiliar de carácter estrictamente <strong>privado e independiente</strong>.
+        <strong>NO representa, NO pertenece, NO está patrocinada, NO está avalada ni tiene vínculo alguno con el Servicio de Administración Tributaria (SAT), la Secretaría de Hacienda y Crédito Público (SHCP) ni ninguna entidad gubernamental de los Estados Unidos Mexicanos.</strong>
+        <br /><br />
+        Los cálculos auxiliares de ISR e IVA se realizan exclusivamente sobre la información que el usuario importa voluntariamente, tomando como referencia las leyes fiscales públicas de México consultables en fuentes oficiales del Estado:
+        <a href="https://www.sat.gob.mx" target="_blank" rel="noopener noreferrer">sat.gob.mx</a> y
+        <a href="https://www.diputados.gob.mx/LeyesBiblio/" target="_blank" rel="noopener noreferrer">diputados.gob.mx/LeyesBiblio</a>.
+        Para presentar declaraciones oficiales, generar acuses o pagar contribuciones, el usuario debe acudir directamente al portal oficial del SAT.
+      </div>
+    </aside>
+
+    <h2 class="section-heading">📄 Documentos Legales y de Cumplimiento</h2>
+    <section class="docs-grid" aria-label="Documentos públicos disponibles">
+
+      <a href="./privacy_policy.html" class="doc-card">
+        <div>
+          <span class="doc-tag">Privacidad • LFPDPPP</span>
+          <h2>Aviso de Privacidad Integral</h2>
+          <p>
+            Compromiso vinculante de arquitectura Zero-Knowledge, datos procesados localmente, cero servidores externos, HMS Core IAP, SDKs, permisos y Derechos ARCO.
+          </p>
+        </div>
+        <span class="doc-cta">Consultar Aviso de Privacidad ➔</span>
+      </a>
+
+      <a href="./terms_of_service.html" class="doc-card">
+        <div>
+          <span class="doc-tag emerald">Contrato • 20 Cláusulas</span>
+          <h2>Términos y Condiciones de Uso</h2>
+          <p>
+            Licencia de software, ausencia de vínculo gubernamental, prohibición de CIEC/e.firma, propiedad intelectual, suscripciones Huawei IAP y reembolsos de 30 días.
+          </p>
+        </div>
+        <span class="doc-cta">Leer Términos y Condiciones ➔</span>
+      </a>
+
+      <a href="./data_deletion.html" class="doc-card">
+        <div>
+          <span class="doc-tag">Huawei User Data Deletion</span>
+          <h2>Eliminación de Datos del Usuario</h2>
+          <p>
+            Instrucciones paso a paso para borrar comprobantes individuales, reiniciar periodos, purgar almacenamiento local o cancelar suscripciones en HUAWEI ID.
+          </p>
+        </div>
+        <span class="doc-cta">Ver Procedimiento de Borrado ➔</span>
+      </a>
+
+      <a href="./support.html" class="doc-card">
+        <div>
+          <span class="doc-tag emerald">Atención y FAQ</span>
+          <h2>Centro de Soporte y Contacto</h2>
+          <p>
+            Canal oficial de soporte técnico, solicitudes ARCO, compatibilidad con Huawei HMS/HarmonyOS, restauración de compras PRO y garantía de devolución.
+          </p>
+        </div>
+        <span class="doc-cta">Ir a Soporte y Contacto ➔</span>
+      </a>
+
+      <a href="./politicas.html" class="doc-card">
+        <div>
+          <span class="doc-tag">Vista Integrada</span>
+          <h2>Portal Legal Unificado</h2>
+          <p>
+            Consulta en una sola pantalla con pestañas navegables el Aviso de Privacidad, Términos, Eliminación de Datos y Ficha de Contacto para Huawei AppGallery.
+          </p>
+        </div>
+        <span class="doc-cta">Abrir Vista Unificada ➔</span>
+      </a>
+
+    </section>
+
+    <section class="transparency-card" aria-label="Ficha de transparencia para Huawei AppGallery Connect">
+      <h2 class="section-heading" style="margin-top: 0;">🛡️ Ficha de Transparencia para Huawei AppGallery Connect</h2>
+      <p style="font-size: 0.88rem; color: var(--text-sub);">
+        Resumen técnico verificable para revisión de privacidad, seguridad de datos y cumplimiento normativo en tienda:
+      </p>
+
+      <div class="spec-grid">
+        <div class="spec-item">
+          <div class="spec-label">Aplicación y Paquete</div>
+          <div class="spec-value">
+            <strong>RESICO Fácil Mx</strong><br />
+            Paquete: <code>mx.resicofacil.app</code><br />
+            Versión de referencia: <code>1.1.0</code> (Edición HMS Core)
+          </div>
+        </div>
+
+        <div class="spec-item">
+          <div class="spec-label">Arquitectura de Privacidad</div>
+          <div class="spec-value">
+            <strong>100% Local (Zero-Knowledge)</strong>. Los XML CFDI y cálculos se procesan únicamente en el dispositivo (IndexedDB / LocalStorage). Cero servidores remotos propios y cero solicitud de CIEC o e.firma (<code>.cer</code>/<code>.key</code>).
+          </div>
+        </div>
+
+        <div class="spec-item">
+          <div class="spec-label">Compras Integradas (Huawei IAP)</div>
+          <div class="spec-value">
+            Exclusivamente <strong>HMS Core In-App Purchases</strong>:<br />
+            • <code>resico_pro_mensual</code> ($50.00 MXN/mes)<br />
+            • <code>resico_pro_anual</code> ($199.00 MXN/año)<br />
+            Garantía de reembolso de 30 días y gestión en HUAWEI ID.
+          </div>
+        </div>
+
+        <div class="spec-item">
+          <div class="spec-label">Permisos y SDKs</div>
+          <div class="spec-value">
+            Integra únicamente <strong>HMS Core IAP SDK</strong>. Sin SDKs publicitarios ni rastreadores. Selección manual de archivos XML/ZIP/carpeta mediante Storage Access Framework (SAF) y red solo para validar suscripciones Huawei IAP.
+          </div>
+        </div>
+
+        <div class="spec-item">
+          <div class="spec-label">Público Objetivo</div>
+          <div class="spec-value">
+            Exclusivo para personas físicas <strong>mayores de 18 años</strong> contribuyentes en México (territorio de los Estados Unidos Mexicanos).
+          </div>
+        </div>
+
+        <div class="spec-item">
+          <div class="spec-label">Contacto Oficial y ARCO</div>
+          <div class="spec-value">
+            <a href="mailto:resico-facil@outlook.com" style="color: #38BDF8; font-weight: 700; text-decoration: underline;">resico-facil@outlook.com</a><br />
+            Horario: Lunes a Viernes, 9:00 a 18:00 hrs (Centro de México).
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2027 RESICO Fácil Mx (<code>mx.resicofacil.app</code>). Plataforma privada e independiente; sin afiliación con el SAT ni la SHCP.</p>
+    <p style="margin-top: 8px;">
+      <a href="./privacy_policy.html">Aviso de Privacidad</a> ·
+      <a href="./terms_of_service.html">Términos y Condiciones</a> ·
+      <a href="./data_deletion.html">Eliminación de Datos</a> ·
+      <a href="./support.html">Soporte</a> ·
+      <a href="./politicas.html">Vista Unificada</a>
+    </p>
+  </footer>
+
+</body>
+</html>

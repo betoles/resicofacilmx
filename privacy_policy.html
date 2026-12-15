@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aviso de Privacidad Integral (LFPDPPP) — RESICO Fácil Mx</title>
+  <meta name="description" content="Aviso de Privacidad Integral de RESICO Fácil Mx (mx.resicofacil.app) conforme a la LFPDPPP y requisitos de Huawei AppGallery Connect. Compromiso vinculante de Arquitectura Zero-Knowledge." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon-master.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      background: #04120B;
+      background-image:
+        radial-gradient(circle at 15% 18%, rgba(16, 185, 129, 0.14) 0%, transparent 40%),
+        radial-gradient(circle at 85% 82%, rgba(56, 189, 248, 0.12) 0%, transparent 45%);
+      color: #E2E8F0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+    .site-header {
+      padding: 14px 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      background: rgba(4, 18, 11, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .header-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .brand-link img {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+    .nav-links {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: #94A3B8;
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+    .nav-links a:hover {
+      color: #38BDF8;
+    }
+    .nav-links a.nav-home {
+      color: #34D399;
+      font-weight: 700;
+    }
+    .legal-container {
+      max-width: 880px;
+      margin: 34px auto 64px;
+      padding: 0 20px;
+    }
+    @media (max-width: 640px) {
+      .legal-container {
+        margin: 16px auto 40px;
+        padding: 0 12px;
+      }
+    }
+    .legal-card {
+      background: rgba(6, 38, 26, 0.78);
+      border: 1.5px solid rgba(16, 185, 129, 0.25);
+      border-top: 1.5px solid rgba(56, 189, 248, 0.5);
+      border-radius: 24px;
+      padding: 34px 36px;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.7), 0 0 40px rgba(56, 189, 248, 0.08);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+    @media (max-width: 640px) {
+      .legal-card {
+        padding: 22px 16px;
+        border-radius: 18px;
+      }
+    }
+    h1 {
+      font-size: 1.95rem;
+      font-weight: 900;
+      color: #FFF;
+      margin: 0 0 8px 0;
+      letter-spacing: -0.5px;
+      line-height: 1.25;
+    }
+    @media (max-width: 640px) {
+      h1 { font-size: 1.45rem; }
+    }
+    .legal-subtitle {
+      font-size: 0.89rem;
+      color: #94A3B8;
+      margin-bottom: 18px;
+      line-height: 1.6;
+    }
+    .preamble-text {
+      font-size: 0.91rem;
+      color: #CBD5E1;
+      line-height: 1.65;
+      margin-bottom: 20px;
+    }
+    p, li {
+      font-size: 0.91rem;
+      color: #CBD5E1;
+      line-height: 1.7;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 12px 0;
+    }
+    li {
+      margin-bottom: 9px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background: rgba(56, 189, 248, 0.14);
+      color: #BAE6FD;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 0.84rem;
+    }
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(56, 189, 248, 0.15);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #38BDF8;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 14px;
+    }
+    .zero-box {
+      background: rgba(16, 185, 129, 0.12);
+      border: 1.5px solid rgba(52, 211, 153, 0.4);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin: 14px 0;
+      color: #E2E8F0;
+      line-height: 1.65;
+    }
+    .contact-box {
+      background: rgba(56, 189, 248, 0.1);
+      border: 1.5px solid rgba(56, 189, 248, 0.35);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin: 14px 0;
+      line-height: 1.65;
+    }
+    .accordion-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 18px 0 14px 0;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .accordion-indicator {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #38BDF8;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .accordion-btn-group {
+      display: flex;
+      gap: 8px;
+    }
+    .accordion-ctrl-btn {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #CBD5E1;
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .accordion-ctrl-btn:hover {
+      background: rgba(56, 189, 248, 0.15);
+      color: #38BDF8;
+      border-color: rgba(56, 189, 248, 0.35);
+    }
+    .accordion-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .accordion-item {
+      background: rgba(4, 24, 16, 0.65);
+      border: 1.5px solid rgba(56, 189, 248, 0.16);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .accordion-item.active {
+      border-color: #38BDF8;
+      background: rgba(6, 38, 28, 0.88);
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.5), 0 0 20px rgba(56, 189, 248, 0.14);
+    }
+    .accordion-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 16px;
+      cursor: pointer;
+      user-select: none;
+      gap: 12px;
+    }
+    .accordion-header-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1;
+    }
+    .accordion-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: #38BDF8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.82rem;
+      font-weight: 850;
+      flex-shrink: 0;
+    }
+    .accordion-item.active .accordion-num {
+      background: #38BDF8;
+      color: #04120B;
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.5);
+    }
+    .accordion-title {
+      font-size: 0.94rem;
+      font-weight: 750;
+      color: #FFF;
+      line-height: 1.35;
+      text-align: left;
+    }
+    @media (max-width: 640px) {
+      .accordion-title { font-size: 0.87rem; }
+    }
+    .accordion-icon {
+      width: 20px;
+      height: 20px;
+      color: #94A3B8;
+      transition: transform 0.25s ease, color 0.2s;
+      flex-shrink: 0;
+    }
+    .accordion-item.active .accordion-icon {
+      transform: rotate(180deg);
+      color: #38BDF8;
+    }
+    .accordion-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+    .accordion-item.active .accordion-body {
+      max-height: 3000px;
+    }
+    .accordion-content {
+      padding: 14px 18px 18px 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    footer {
+      padding: 24px 20px 36px;
+      text-align: center;
+      font-size: 0.79rem;
+      color: #94A3B8;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    footer a {
+      color: #34D399;
+      text-decoration: none;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="./index.html" class="brand-link">
+        <img
+          src="./icons/logo-brand.png"
+          alt="RESICO Fácil Mx"
+          onerror="this.onerror=null;this.src='./icons/icon-master.svg';"
+        />
+        <strong style="color: #FFF; font-size: 1.1rem;">RESICO Fácil Mx</strong>
+      </a>
+      <nav class="nav-links" aria-label="Navegación legal">
+        <a href="./index.html" class="nav-home">Inicio / Portal Legal</a>
+        <a href="./terms_of_service.html">Términos y Condiciones</a>
+        <a href="./data_deletion.html">Eliminación de Datos</a>
+        <a href="./support.html">Soporte</a>
+        <a href="./politicas.html">Vista Unificada</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="legal-container">
+    <div class="legal-card">
+      <div class="badge-pill">Aviso Integral • LFPDPPP (México) &amp; Huawei AppGallery</div>
+      <h1>Aviso de Privacidad Integral</h1>
+      <div class="legal-subtitle">
+        Compromiso Institucional y Vinculante de Privacidad Absoluta Zero-Knowledge (Cero-Conocimiento) para la aplicación <strong>RESICO Fácil Mx</strong> (<code>mx.resicofacil.app</code>).
+      </div>
+
+      <div class="preamble-text">
+        En estricto apego a las disposiciones de la <strong>Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP)</strong> vigente y los lineamientos de la autoridad competente en materia de protección de datos en México (<strong>Secretaría Anticorrupción y Buen Gobierno</strong>), así como a las políticas de privacidad de <strong>Huawei AppGallery Connect</strong>, se pone a disposición de los usuarios mayores de 18 años el presente Aviso de Privacidad Integral.
+      </div>
+
+      <div class="accordion-toolbar">
+        <div class="accordion-indicator">
+          <svg style="width: 15px; height: 15px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+          <span>9 Puntos Clave de Privacidad y Seguridad</span>
+        </div>
+        <div class="accordion-btn-group">
+          <button type="button" class="accordion-ctrl-btn" onclick="toggleAllAccordion(true)">📂 Expandir Todos</button>
+          <button type="button" class="accordion-ctrl-btn" onclick="toggleAllAccordion(false)">📁 Colapsar Todos</button>
+        </div>
+      </div>
+
+      <div class="accordion-list" id="accordionList">
+
+        <!-- PUNTO 1 -->
+        <div class="accordion-item active" id="accItem1">
+          <div class="accordion-header" onclick="toggleAccordion('accItem1')">
+            <div class="accordion-header-left">
+              <span class="accordion-num">1</span>
+              <span class="accordion-title">Identidad y Domicilio del Responsable</span>
+            </div>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="accordion-body">
+            <div class="accordion-content">
+              <p>
+                El responsable del desarrollo y custodia tecnológica de la aplicación <strong>RESICO Fácil Mx</strong> (paquete <code>mx.resicofacil.app</code>) es el desarrollador independiente <strong>Betoles</strong>, con residencia técnica y legal en los <strong>Estados Unidos Mexicanos</strong>.
+              </p>
+              <p>
+                Se establece como canal oficial de atención, dudas de privacidad, quejas y solicitudes en materia de datos personales el buzón electrónico: <a href="mailto:resico-facil@outlook.com" style="color: #38BDF8; text-decoration: underline; font-weight: 700;">resico-facil@outlook.com</a>.
+              </p>
+              <p>
+                <em>Nota de independencia institucional:</em> RESICO Fácil Mx es una herramienta privada y no pertenece ni representa al Servicio de Administración Tributaria (SAT), la Secretaría de Hacienda y Crédito Público (SHCP) ni ninguna autoridad gubernamental.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PUNTO 2 -->
+        <div class="accordion-item active" id="accItem2">
+          <div class="accordion-header" onclick="toggleAccordion('accItem2')">
+            <div class="accordion-header-left">
+              <span class="accordion-num">2</span>
+              <span class="accordion-title">Arquitectura Zero-Knowledge y Prohibición de CIEC / e.firma</span>
+            </div>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="accordion-body">
+            <div class="accordion-content">
+              <div class="zero-box">
+                <strong style="color: #34D399; font-size: 0.95rem; display: block; margin-bottom: 6px;">🔒 COMPROMISO LEGAL Y TECNOLÓGICO INDUBITABLE:</strong>
+                RESICO Fácil Mx fue diseñada y construida bajo una estricta <strong>Arquitectura de Cero-Conocimiento (Zero-Knowledge)</strong>. Esto garantiza legal y técnicamente que <strong>NINGÚN DATO PERSONAL, FINANCIERO NI FISCAL ES TRANSMITIDO A SERVIDORES PROPIOS EN LA NUBE NI ALMACENADO POR EL PRESTADOR DEL SERVICIO</strong>.
+              </div>
+              <p>
+                Toda la lectura de comprobantes fiscales CFDI (versiones 4.0 y 3.3), el desglose de subtotales, cálculo de ISR e IVA, acreditamientos y clasificación contable se ejecutan <strong>exclusivamente de forma local dentro de la memoria y base de datos del propio dispositivo del usuario</strong>.
+              </p>
+              <ul>
+                <li><strong>PROHIBICIÓN ABSOLUTA DE CONTRASEÑAS DEL SAT (CIEC) Y E.FIRMA:</strong> RESICO Fácil Mx jamás solicita, recibe, procesa ni almacena tu contraseña del SAT (CIEC) ni tus archivos privados de firma electrónica avanzada (<code>.cer</code>, <code>.key</code> o contraseña de clave privada) ni Certificados de Sello Digital (CSD).</li>
+                <li><strong>Cero servidores centrales de facturas:</strong> El equipo desarrollador no opera servidores remotos que almacenen tus comprobantes XML, RFC ni importes monetarios.</li>
+                <li><strong>Incapacidad técnica de acceso remoto:</strong> Los desarrolladores de RESICO Fácil Mx son técnicamente incapaces de consultar, recuperar o descifrar la información contable almacenada localmente en el dispositivo del usuario.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- PUNTO 3 -->
+        <div class="accordion-item active" id="accItem3">
+          <div class="accordion-header" onclick="toggleAccordion('accItem3')">
+            <div class="accordion-header-left">
+              <span class="accordion-num">3</span>
+              <span class="accordion-title">Datos Fiscales Procesados Exclusivamente en el Dispositivo Local</span>
+            </div>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="accordion-body">
+            <div class="accordion-content">
+              <p>
+                La aplicación procesa únicamente la información contenida en los archivos XML CFDI que el usuario selecciona e importa voluntariamente desde su propio dispositivo, carpeta o memoria externa:
+              </p>
+              <ul>
+                <li>Registro Federal de Contribuyentes (RFC) del emisor y del receptor.</li>
+                <li>Nombre, denominación o razón social contenida en el comprobante fiscal.</li>
+                <li>Folio fiscal (UUID), fecha de emisión/timbrado, método y forma de pago, y régimen fiscal.</li>
+                <li>Subtotales, importes totales, impuestos trasladados (IVA) e impuestos retenidos (ISR / IVA).</li>
+                <li>Claves de Producto o Servicio del catálogo del SAT y descripciones para clasificar gastos o deducciones personales.</li>
+              </ul>
+              <p>
+                Todos estos datos permanecen estrictamente bajo custodia del usuario dentro de su equipo. No se recopilan datos biométricos, agenda de contactos, ubicación GPS, historial de llamadas ni fotografías.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PUNTO 4 -->
+        <div class="accordion-item active" id="accItem4">
+          <div class="accordion-header" onclick="toggleAccordion('accItem4')">
+            <div class="accordion-header-left">
+              <span class="accordion-num">4</span>
+              <span class="accordion-title">Finalidades Primarias del Tratamiento (Sin Publicidad ni Rastreo)</span>
+            </div>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="accordion-body">
+            <div class="accordion-content">
+              <p><strong>Finalidades Primarias (100% locales en el dispositivo):</strong></p>
+              <ul>
+                <li>Leer, validar y evitar duplicidad de archivos XML CFDI importados por el usuario.</li>
+                <li>Calcular de forma auxiliar el pago provisional mensual de ISR (Art. 113-E LISR) y el saldo mensual de IVA.</li>
+                <li>Monitorear localmente el semáforo de permanencia respecto al límite anual de ingresos de RESICO ($5,000,000.00 MXN).</li>
+                <li>Generar cédulas auxiliares, libros en Excel (<code>.xlsx</code>), reportes imprimibles PDF y respaldos locales (<code>.resicobackup</code>) en el propio dispositivo del usuario.</li>
+              </ul>
+              <p>
+                <strong>Ausencia total de finalidades publicitarias o de rastreo:</strong> Ni la aplicación móvil ni este portal estático realizan publicidad dirigida, perfilamiento comercial, venta de audiencias ni seguimiento comportamental mediante cookies de terceros.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PUNTO 5 -->
+        <div class="accordion-item active" id="accItem5">
+          <div class="accordion-header" onclick="toggleAccordion('accItem5')">
+            <div class="accordion-header-left">
+              <span class="accordion-num">5</span>
+              <span class="accordion-title">Pagos y Suscripciones mediante Huawei AppGallery (HMS Core IAP)</span>
+            </div>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="accordion-body">
+            <div class="accordion-content">
+              <p>
+                Las suscripciones y pagos de la modalidad PRO (<code>resico_pro_mensual</code> y <code>resico_pro_anual</code>) se procesan exclusiva y íntegramente a través de la plataforma oficial <strong>Huawei AppGallery</strong> mediante el sistema certificado <strong>HMS Core In-App Purchases (IAP)</strong>.
+              </p>
+              <p>
+                <strong>RESICO FÁCIL MX NUNCA SOLICITA, RECABA, PROCESA NI ALMACENA NÚMEROS DE TARJETAS BANCARIAS, FECHAS DE VENCIMIENTO, CÓDIGOS CVV/CVC, CUENTAS CLABE NI CONTRASEÑAS FINANCIERAS.</strong> Dicha información es tratada de forma nativa y segura por <strong>Huawei Services (Hong Kong) Co., Limited</strong> conforme a sus estándares de seguridad y políticas de privacidad de HUAWEI ID.
+              </p>
+              <p>
+                La aplicación recibe únicamente tokens de verificación criptográfica y estado de vigencia de suscripción emitidos por HMS Core IAP para habilitar las funciones PRO en el dispositivo.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PUNTO 6 -->
+        <div class="accordion-item active" id="accItem6">
+          <div class="accordion-header" onclick="toggleAccordion('accItem6')">
+            <div class="accordion-header-left">
+              <span class="accordion-num">6</span>
+              <span class="accordion-title">SDKs de Terceros y Permisos del Dispositivo</span>
+            </div>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="accordion-body">
+            <div class="accordion-content">
+              <p>
+                Con estricto apego al principio de minimización de datos de Huawei AppGallery Connect:
+              </p>
+              <ul>
+                <li><strong>SDKs integrados:</strong> La edición Huawei AppGallery integra únicamente <strong>HMS Core IAP SDK</strong> (<code>com.huawei.hms:iap</code>) para gestionar compras y restauración de suscripciones oficiales. La aplicación <strong>NO integra SDKs de publicidad</strong>, <strong>NO integra SDKs de analítica comportamental</strong> y <strong>NO contiene servicios ni bibliotecas de otras tiendas</strong>.</li>
+                <li><strong>Permisos de archivos:</strong> La lectura de archivos XML, paquetes ZIP o carpetas se realiza únicamente bajo acción explícita e interactiva del usuario a través del selector nativo del sistema operativo (<em>Storage Access Framework / SAF</em>), sin escaneo oculto ni acceso en segundo plano al almacenamiento del teléfono.</li>
+                <li><strong>Acceso a red:</strong> La conexión a internet se utiliza exclusivamente para consultar catálogo, procesar compras y restaurar el estado de suscripción frente a los servidores oficiales de Huawei IAP cuando el usuario solicita dichas acciones o al verificar vigencia.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- PUNTO 7 -->
+        <div class="accordion-item active" id="accItem7">
+          <div class="accordion-header" onclick="toggleAccordion('accItem7')">
+            <div class="accordion-header-left">
+              <span class="accordion-num">7</span>
+              <span class="accordion-title">Prohibición de Venta/Transferencia y Seguridad del Almacenamiento Local</span>
+            </div>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="accordion-body">
+            <div class="accordion-content">
+              <p>
+                RESICO Fácil Mx <strong>no vende, no renta, no cede, no transfiere ni comparte</strong> datos personales o fiscales con terceros, agencias publicitarias, corredores de datos (<em>data brokers</em>), burós de crédito ni despachos contables.
+              </p>
+              <p>
+                Los comprobantes y configuraciones locales se resguardan en el almacenamiento aislado del propio dispositivo (<strong>IndexedDB y LocalStorage protegidos por el Sandbox de Android / HarmonyOS / EMUI</strong>, con respaldo automático de sistema desactivado: <code>allowBackup="false"</code>). La seguridad física del equipo (PIN, patrón, biometría) queda bajo control del usuario.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PUNTO 8 -->
+        <div class="accordion-item active" id="accItem8">
+          <div class="accordion-header" onclick="toggleAccordion('accItem8')">
+            <div class="accordion-header-left">
+              <span class="accordion-num">8</span>
+              <span class="accordion-title">Conservación, Eliminación de Datos y Derechos ARCO (LFPDPPP)</span>
+            </div>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="accordion-body">
+            <div class="accordion-content">
+              <p>
+                Los datos locales permanecen en el dispositivo únicamente mientras el usuario decida conservarlos. El usuario puede suprimir cualquier factura individual, limpiar un mes completo o borrar el 100% de la base de datos local en cualquier momento sin esperar aprobaciones remotas. Consulta la guía detallada en <a href="./data_deletion.html" style="color: #34D399; font-weight: 700; text-decoration: underline;">Política y Procedimiento de Eliminación de Datos</a>.
+              </p>
+              <p>
+                Conforme a los Artículos 22 al 35 de la LFPDPPP, el titular puede ejercer sus <strong>Derechos ARCO (Acceso, Rectificación, Cancelación y Oposición)</strong> respecto de correos electrónicos enviados voluntariamente a soporte técnico enviando una solicitud por escrito a <a href="mailto:resico-facil@outlook.com" style="color: #38BDF8; text-decoration: underline; font-weight: 700;">resico-facil@outlook.com</a> con su nombre completo, medio de contacto y descripción de su petición. Toda solicitud formal será atendida en un plazo máximo de <strong>20 (veinte) días hábiles</strong>.
+              </p>
+              <div class="contact-box">
+                <strong style="color: #FFF; display: block; margin-bottom: 4px;">Oficina de Privacidad y Atención ARCO:</strong>
+                Correo oficial: <a href="mailto:resico-facil@outlook.com" style="color: #38BDF8; font-weight: 800; text-decoration: underline;">resico-facil@outlook.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PUNTO 9 -->
+        <div class="accordion-item active" id="accItem9">
+          <div class="accordion-header" onclick="toggleAccordion('accItem9')">
+            <div class="accordion-header-left">
+              <span class="accordion-num">9</span>
+              <span class="accordion-title">Restricción de Edad (18+) y Actualizaciones al Aviso de Privacidad</span>
+            </div>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="accordion-body">
+            <div class="accordion-content">
+              <p>
+                RESICO Fácil Mx está dirigido exclusivamente a personas físicas <strong>mayores de 18 años</strong> con capacidad legal para contratar y tributar en México. No recopilamos ni procesamos intencionalmente datos de menores de edad.
+              </p>
+              <p>
+                Este Aviso de Privacidad podrá actualizarse para adecuarse a reformas legales de la LFPDPPP, lineamientos de la Secretaría Anticorrupción y Buen Gobierno o políticas de Huawei AppGallery Connect. Cualquier actualización será publicada en esta misma página pública indicando su fecha de revisión.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="border-top: 1px solid rgba(255,255,255,0.08); margin-top: 28px; padding-top: 16px; font-size: 0.79rem; color: #94A3B8; text-align: center;">
+        Última actualización: Enero de 2027 • Vigente para ciclo fiscal 2027 • Conforme a la LFPDPPP (México) y lineamientos de Huawei AppGallery Connect.
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2027 RESICO Fácil Mx (<code>mx.resicofacil.app</code>). Plataforma privada e independiente de cómputo local Zero-Knowledge.</p>
+    <p style="margin-top: 8px;">
+      <a href="./index.html">Inicio / Portal Legal</a> ·
+      <a href="./terms_of_service.html">Términos y Condiciones</a> ·
+      <a href="./data_deletion.html">Eliminación de Datos</a> ·
+      <a href="./support.html">Soporte</a>
+    </p>
+  </footer>
+
+  <script>
+    function toggleAccordion(itemId) {
+      const item = document.getElementById(itemId);
+      if (!item) return;
+      item.classList.toggle('active');
+    }
+
+    function toggleAllAccordion(expand) {
+      document.querySelectorAll('.accordion-item').forEach(function (el) {
+        if (expand) el.classList.add('active');
+        else el.classList.remove('active');
+      });
+    }
+  </script>
+
+</body>
+</html>

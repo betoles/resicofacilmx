@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política y Procedimiento de Eliminación de Datos — RESICO Fácil Mx</title>
+  <meta name="description" content="Procedimiento oficial de eliminación de datos del usuario para RESICO Fácil Mx (mx.resicofacil.app) conforme a los requisitos de Huawei AppGallery Connect y LFPDPPP." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon-master.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      background: #04120B;
+      background-image:
+        radial-gradient(circle at 15% 20%, rgba(16, 185, 129, 0.14) 0%, transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(56, 189, 248, 0.12) 0%, transparent 45%);
+      color: #E2E8F0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+    .site-header {
+      padding: 14px 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      background: rgba(4, 18, 11, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .header-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .brand-link img {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+    .nav-links {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: #94A3B8;
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+    .nav-links a:hover {
+      color: #38BDF8;
+    }
+    .nav-links a.nav-home {
+      color: #34D399;
+      font-weight: 700;
+    }
+    .legal-container {
+      max-width: 880px;
+      margin: 34px auto 64px;
+      padding: 0 20px;
+    }
+    @media (max-width: 640px) {
+      .legal-container {
+        margin: 16px auto 40px;
+        padding: 0 12px;
+      }
+    }
+    .legal-card {
+      background: rgba(6, 38, 26, 0.78);
+      border: 1.5px solid rgba(56, 189, 248, 0.25);
+      border-top: 1.5px solid rgba(56, 189, 248, 0.5);
+      border-radius: 24px;
+      padding: 34px 36px;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.7), 0 0 40px rgba(56, 189, 248, 0.08);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+    @media (max-width: 640px) {
+      .legal-card {
+        padding: 22px 16px;
+        border-radius: 18px;
+      }
+    }
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(56, 189, 248, 0.15);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #38BDF8;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 1.9rem;
+      font-weight: 900;
+      color: #FFF;
+      margin: 0 0 8px 0;
+      letter-spacing: -0.5px;
+      line-height: 1.25;
+    }
+    @media (max-width: 640px) {
+      h1 { font-size: 1.42rem; }
+    }
+    .subtitle {
+      font-size: 0.92rem;
+      color: #94A3B8;
+      margin-bottom: 20px;
+    }
+    .info-box {
+      background: rgba(56, 189, 248, 0.1);
+      border: 1.5px solid rgba(56, 189, 248, 0.35);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+    }
+    .warn-box {
+      background: rgba(245, 158, 11, 0.1);
+      border: 1.5px solid rgba(251, 191, 36, 0.38);
+      border-left: 5px solid #FBBF24;
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 22px 0;
+      color: #F8FAFC;
+    }
+    .step-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin: 18px 0 24px;
+    }
+    .step-card {
+      background: rgba(4, 24, 16, 0.72);
+      border: 1.5px solid rgba(52, 211, 153, 0.22);
+      border-radius: 16px;
+      padding: 18px 20px;
+    }
+    .step-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+    .step-badge {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 850;
+      font-size: 0.86rem;
+      flex-shrink: 0;
+    }
+    .step-badge.blue {
+      background: rgba(56, 189, 248, 0.18);
+      color: #38BDF8;
+      border: 1px solid rgba(56, 189, 248, 0.4);
+    }
+    .step-badge.green {
+      background: rgba(52, 211, 153, 0.18);
+      color: #34D399;
+      border: 1px solid rgba(52, 211, 153, 0.4);
+    }
+    .step-badge.red {
+      background: rgba(248, 113, 113, 0.18);
+      color: #F87171;
+      border: 1px solid rgba(248, 113, 113, 0.4);
+    }
+    .step-title {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: #FFF;
+    }
+    p, li {
+      font-size: 0.91rem;
+      color: #CBD5E1;
+      line-height: 1.7;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background: rgba(56, 189, 248, 0.14);
+      color: #BAE6FD;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 0.84rem;
+    }
+    .arco-box {
+      background: rgba(16, 185, 129, 0.1);
+      border: 1.5px solid rgba(52, 211, 153, 0.35);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-top: 20px;
+    }
+    footer {
+      padding: 24px 20px 36px;
+      text-align: center;
+      font-size: 0.79rem;
+      color: #94A3B8;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    footer a {
+      color: #34D399;
+      text-decoration: none;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="./index.html" class="brand-link">
+        <img
+          src="./icons/logo-brand.png"
+          alt="RESICO Fácil Mx"
+          onerror="this.onerror=null;this.src='./icons/icon-master.svg';"
+        />
+        <strong style="color: #FFF; font-size: 1.1rem;">RESICO Fácil Mx</strong>
+      </a>
+      <nav class="nav-links" aria-label="Navegación legal">
+        <a href="./index.html" class="nav-home">Inicio / Portal Legal</a>
+        <a href="./privacy_policy.html">Aviso de Privacidad</a>
+        <a href="./terms_of_service.html">Términos y Condiciones</a>
+        <a href="./support.html">Soporte</a>
+        <a href="./politicas.html">Vista Unificada</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="legal-container">
+    <div class="legal-card">
+      <div class="badge-pill">Huawei AppGallery User Data Deletion Policy • LFPDPPP</div>
+      <h1>Política y Procedimiento de Eliminación de Datos del Usuario</h1>
+      <p class="subtitle">
+        Guía transparente para suprimir de inmediato toda información local en <strong>RESICO Fácil Mx</strong> (<code>mx.resicofacil.app</code>).
+      </p>
+
+      <div class="info-box">
+        <strong style="color: #38BDF8; display: block; margin-bottom: 6px; font-size: 0.96rem;">🔒 ARQUITECTURA ZERO-KNOWLEDGE SIN CUENTAS EN LA NUBE</strong>
+        <p style="margin: 0; color: #F1F5F9;">
+          <strong>RESICO Fácil Mx (<code>mx.resicofacil.app</code>)</strong> <strong>no crea cuentas de usuario en la nube ni almacena sus facturas XML, RFC o cálculos en servidores remotos</strong>. Toda la información reside exclusivamente dentro del almacenamiento local (IndexedDB y LocalStorage) de su propio dispositivo, por lo que el usuario conserva el control absoluto de borrado instantáneo sin depender de terceros.
+        </p>
+      </div>
+
+      <h2 style="font-size: 1.15rem; color: #FFF; margin: 0 0 12px;">Cómo eliminar sus datos en cualquier momento</h2>
+
+      <div class="step-list">
+        <div class="step-card">
+          <div class="step-header">
+            <span class="step-badge blue">A</span>
+            <div class="step-title">Eliminar una factura individual dentro de la app</div>
+          </div>
+          <p style="margin: 0;">
+            Ingrese a la pestaña <strong>Facturas</strong>, localice el comprobante fiscal que desea suprimir y pulse el botón de eliminar (papelera). Tras confirmar la acción, el registro se borra de forma inmediata de la base de datos local y la cédula se recalcula al instante.
+          </p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-header">
+            <span class="step-badge green">B</span>
+            <div class="step-title">Limpiar todo el mes o periodo con "Nuevo Mes / Limpiar"</div>
+          </div>
+          <p style="margin: 0;">
+            Dentro de la aplicación, pulse el botón <strong>"Nuevo Mes / Limpiar"</strong> y confirme el reinicio. Esta acción purga los comprobantes cargados del periodo activo y restablece los contadores locales a cero.
+          </p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-header">
+            <span class="step-badge red">C</span>
+            <div class="step-title">Borrado total definitivo desde Ajustes o desinstalando la app</div>
+          </div>
+          <p style="margin: 0;">
+            Para eliminar el 100% de cualquier dato, perfil de RFC o preferencia guardada localmente, abra en su dispositivo:
+            <strong>Ajustes &gt; Aplicaciones &gt; RESICO Fácil Mx &gt; Almacenamiento &gt; Borrar datos / Borrar almacenamiento</strong>, o bien desinstale directamente la aplicación. Al no existir copia en servidores remotos propios, el borrado es físico, inmediato e irreversible.
+          </p>
+        </div>
+      </div>
+
+      <div class="warn-box">
+        <strong style="color: #FBBF24; display: block; margin-bottom: 6px; font-size: 0.95rem;">⚠️ Aviso Importante para Suscripciones PRO Activas (Huawei AppGallery)</strong>
+        <p style="margin: 0; color: #F8FAFC;">
+          Desinstalar la aplicación o borrar sus datos locales elimina inmediatamente toda la información fiscal almacenada en su teléfono, pero <strong>no cancela automáticamente la renovación periódica</strong> de una suscripción PRO activa gestionada por Huawei. Para detener futuros cobros, cancele su suscripción desde:
+          <strong>Ajustes del dispositivo &gt; HUAWEI ID &gt; Pagos y compras &gt; Suscripciones</strong> (o mediante el botón <em>"Administrar / Cancelar"</em> dentro de la app).
+        </p>
+      </div>
+
+      <div class="arco-box">
+        <strong style="color: #34D399; display: block; margin-bottom: 6px; font-size: 0.96rem;">📧 Eliminación de Correos de Soporte y Derechos ARCO</strong>
+        <p style="margin: 0 0 8px 0;">
+          Si usted envió voluntariamente algún correo electrónico previo de soporte o aclaración a nuestro buzón oficial y desea solicitar la eliminación o cancelación de dicho historial de correspondencia conforme a sus <strong>Derechos ARCO (LFPDPPP)</strong>, escriba a:
+        </p>
+        <p style="margin: 0; font-weight: 800;">
+          <a href="mailto:resico-facil@outlook.com?subject=Solicitud%20de%20Eliminacion%20de%20Datos%20(ARCO)%20-%20RESICO%20Facil%20Mx" style="color: #38BDF8; text-decoration: underline;">resico-facil@outlook.com</a>
+        </p>
+        <p style="margin: 8px 0 0 0; font-size: 0.85rem; color: #94A3B8;">
+          Indique su nombre completo, el correo desde el cual nos escribió y su petición de cancelación. Responderemos en un plazo máximo de <strong>20 (veinte) días hábiles</strong>.
+        </p>
+      </div>
+
+      <div style="border-top: 1px solid rgba(255,255,255,0.08); margin-top: 28px; padding-top: 16px; font-size: 0.79rem; color: #94A3B8; text-align: center;">
+        Última actualización: Enero de 2027 • RESICO Fácil Mx (<code>mx.resicofacil.app</code>) • Cumplimiento Huawei AppGallery Connect.
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2027 RESICO Fácil Mx (<code>mx.resicofacil.app</code>). Plataforma privada e independiente; sin afiliación con el SAT ni la SHCP.</p>
+    <p style="margin-top: 8px;">
+      <a href="./index.html">Inicio / Portal Legal</a> ·
+      <a href="./privacy_policy.html">Aviso de Privacidad</a> ·
+      <a href="./terms_of_service.html">Términos y Condiciones</a> ·
+      <a href="./support.html">Soporte</a>
+    </p>
+  </footer>
+
+</body>
+</html>

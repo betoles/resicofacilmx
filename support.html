@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Centro de Soporte, Contacto y FAQ — RESICO Fácil Mx</title>
+  <meta name="description" content="Canal oficial de soporte técnico, preguntas frecuentes, suscripciones Huawei IAP, garantía de reembolso de 30 días y ficha de cumplimiento para RESICO Fácil Mx (mx.resicofacil.app)." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon-master.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      background: #04120B;
+      background-image:
+        radial-gradient(circle at 15% 18%, rgba(16, 185, 129, 0.14) 0%, transparent 40%),
+        radial-gradient(circle at 85% 82%, rgba(56, 189, 248, 0.12) 0%, transparent 45%);
+      color: #E2E8F0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+    .site-header {
+      padding: 14px 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      background: rgba(4, 18, 11, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .header-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .brand-link img {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+    .nav-links {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: #94A3B8;
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+    .nav-links a:hover {
+      color: #34D399;
+    }
+    .nav-links a.nav-home {
+      color: #34D399;
+      font-weight: 700;
+    }
+    .legal-container {
+      max-width: 880px;
+      margin: 34px auto 64px;
+      padding: 0 20px;
+    }
+    @media (max-width: 640px) {
+      .legal-container {
+        margin: 16px auto 40px;
+        padding: 0 12px;
+      }
+    }
+    .legal-card {
+      background: rgba(6, 38, 26, 0.78);
+      border: 1.5px solid rgba(52, 211, 153, 0.25);
+      border-top: 1.5px solid rgba(52, 211, 153, 0.45);
+      border-radius: 24px;
+      padding: 34px 36px;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.7), 0 0 40px rgba(16,185,129,0.08);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+    @media (max-width: 640px) {
+      .legal-card {
+        padding: 22px 16px;
+        border-radius: 18px;
+      }
+    }
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(52, 211, 153, 0.4);
+      color: #34D399;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 1.9rem;
+      font-weight: 900;
+      color: #FFF;
+      margin: 0 0 8px 0;
+      letter-spacing: -0.5px;
+      line-height: 1.25;
+    }
+    @media (max-width: 640px) {
+      h1 { font-size: 1.42rem; }
+    }
+    .contact-card {
+      background: rgba(56, 189, 248, 0.1);
+      border: 1.5px solid rgba(56, 189, 248, 0.35);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin: 18px 0 26px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .email-btn {
+      background: #38BDF8;
+      color: #04120B;
+      font-weight: 800;
+      font-size: 0.88rem;
+      padding: 11px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 16px rgba(56, 189, 248, 0.35);
+    }
+    .email-btn:hover {
+      background: #7DD3FC;
+    }
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin: 16px 0 26px;
+    }
+    .faq-item {
+      background: rgba(4, 24, 16, 0.72);
+      border: 1.5px solid rgba(56, 189, 248, 0.18);
+      border-radius: 16px;
+      padding: 18px 20px;
+    }
+    .faq-item h2 {
+      font-size: 1rem;
+      font-weight: 800;
+      color: #FFF;
+      margin: 0 0 6px 0;
+    }
+    .faq-item p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #CBD5E1;
+    }
+    .tech-sheet {
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px dashed rgba(255, 255, 255, 0.16);
+      border-radius: 16px;
+      padding: 20px 22px;
+    }
+    .tech-sheet ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0 0;
+    }
+    .tech-sheet li {
+      font-size: 0.88rem;
+      color: #CBD5E1;
+      margin-bottom: 6px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background: rgba(56, 189, 248, 0.14);
+      color: #BAE6FD;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 0.84rem;
+    }
+    footer {
+      padding: 24px 20px 36px;
+      text-align: center;
+      font-size: 0.79rem;
+      color: #94A3B8;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    footer a {
+      color: #34D399;
+      text-decoration: none;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="./index.html" class="brand-link">
+        <img
+          src="./icons/logo-brand.png"
+          alt="RESICO Fácil Mx"
+          onerror="this.onerror=null;this.src='./icons/icon-master.svg';"
+        />
+        <strong style="color: #FFF; font-size: 1.1rem;">RESICO Fácil Mx</strong>
+      </a>
+      <nav class="nav-links" aria-label="Navegación legal">
+        <a href="./index.html" class="nav-home">Inicio / Portal Legal</a>
+        <a href="./privacy_policy.html">Aviso de Privacidad</a>
+        <a href="./terms_of_service.html">Términos y Condiciones</a>
+        <a href="./data_deletion.html">Eliminación de Datos</a>
+        <a href="./politicas.html">Vista Unificada</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="legal-container">
+    <div class="legal-card">
+      <div class="badge-pill">Soporte Oficial &amp; Derechos ARCO • Huawei AppGallery</div>
+      <h1>Centro de Soporte, Contacto y Preguntas Frecuentes</h1>
+      <p style="color: #94A3B8; font-size: 0.92rem; margin-bottom: 6px;">
+        Atención técnica, suscripciones Huawei IAP, garantía de reembolso y solicitudes de privacidad para <strong>RESICO Fácil Mx</strong> (<code>mx.resicofacil.app</code>).
+      </p>
+
+      <div class="contact-card">
+        <div>
+          <strong style="color: #FFF; font-size: 1.05rem; display: block; margin-bottom: 4px;">Buzón Oficial de Soporte y Privacidad</strong>
+          <p style="margin: 0; font-size: 0.88rem; color: #CBD5E1;">
+            Horario de atención: Lunes a Viernes de 9:00 a 18:00 hrs (Tiempo del Centro de México)
+          </p>
+          <p style="margin: 6px 0 0 0; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.95rem; font-weight: 700; color: #FFF;">
+            resico-facil@outlook.com
+          </p>
+        </div>
+        <a href="mailto:resico-facil@outlook.com?subject=Soporte%20RESICO%20Facil%20Mx%20(Huawei%20AppGallery)" class="email-btn">
+          <span>✉️ Enviar Correo a Soporte</span>
+        </a>
+      </div>
+
+      <h2 style="font-size: 1.15rem; color: #FFF; margin: 0 0 12px;">Preguntas Frecuentes (FAQ)</h2>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <h2>1. ¿Es compatible con dispositivos Huawei HMS, HarmonyOS, EMUI y Android estándar?</h2>
+          <p>
+            Sí. La edición oficial de <strong>RESICO Fácil Mx</strong> para Huawei AppGallery opera de forma nativa con <strong>HMS Core IAP</strong> y no depende de servicios externos de terceros. Funciona en teléfonos y tablets Huawei con HarmonyOS / EMUI (incluyendo dispositivos HMS-only), así como en dispositivos Android estándar con Huawei AppGallery / HMS Core instalado.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h2>2. ¿Necesito ingresar mi contraseña del SAT (CIEC) o mi e.firma?</h2>
+          <p>
+            <strong>No, nunca.</strong> Por diseño de seguridad <em>Zero-Knowledge</em>, la aplicación prohíbe solicitar contraseñas del SAT (CIEC) o archivos de firma electrónica (<code>.cer</code> / <code>.key</code>). Toda lectura de facturas XML CFDI se efectúa localmente en su dispositivo.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h2>3. ¿Cómo activo, restauro o cancelo la suscripción PRO en Huawei AppGallery?</h2>
+          <p>
+            Las suscripciones (<code>resico_pro_mensual</code> de $50.00 MXN/mes y <code>resico_pro_anual</code> de $199.00 MXN/año) se procesan exclusivamente con <strong>Huawei In-App Purchases (HMS Core IAP)</strong> vinculado a su HUAWEI ID. Si cambia de equipo o reinstala, use el botón <strong>"Restaurar compras"</strong> en la pantalla PRO. Para cancelar la renovación automática, ingrese en su teléfono a <strong>Ajustes &gt; HUAWEI ID &gt; Pagos y compras &gt; Suscripciones</strong> o pulse <strong>"Administrar / Cancelar"</strong> dentro de la app.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h2>4. ¿Cómo solicito un reembolso bajo la Garantía de Satisfacción de 30 días?</h2>
+          <p>
+            Escriba dentro de los primeros 30 días naturales posteriores a su compra a <a href="mailto:resico-facil@outlook.com" style="color: #34D399; font-weight: 700;">resico-facil@outlook.com</a> adjuntando su comprobante o número de pedido de Huawei AppGallery para recibir atención y guía directa sobre la devolución.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h2>5. ¿RESICO Fácil Mx pertenece al SAT o presenta declaraciones ante el Gobierno?</h2>
+          <p>
+            <strong>No.</strong> Es una herramienta privada e independiente. Los cálculos son auxiliares con base en las leyes fiscales públicas disponibles en <a href="https://www.sat.gob.mx" target="_blank" rel="noopener noreferrer" style="color: #FBBF24;">sat.gob.mx</a> y <a href="https://www.diputados.gob.mx/LeyesBiblio/" target="_blank" rel="noopener noreferrer" style="color: #FBBF24;">diputados.gob.mx/LeyesBiblio</a>. La presentación formal se realiza exclusivamente en el portal oficial del SAT.
+          </p>
+        </div>
+      </div>
+
+      <section class="tech-sheet" aria-label="Ficha técnica Huawei AppGallery Connect">
+        <strong style="color: #FFF; font-size: 0.96rem;">Ficha Técnica de Cumplimiento Huawei AppGallery Connect</strong>
+        <ul>
+          <li>• <strong>Nombre de la Aplicación:</strong> RESICO Fácil Mx</li>
+          <li>• <strong>Package Name:</strong> <code>mx.resicofacil.app</code></li>
+          <li>• <strong>Versión de Referencia:</strong> <code>1.1.0</code> (HMS Core Edition)</li>
+          <li>• <strong>Categoría:</strong> Finanzas / Herramientas de Productividad</li>
+          <li>• <strong>Tipo de Software:</strong> Privado, Independiente y Zero-Knowledge (100% Local)</li>
+          <li>• <strong>Pasarela Oficial:</strong> Huawei AppGallery / HMS Core In-App Purchases (<code>resico_pro_mensual</code>, <code>resico_pro_anual</code>)</li>
+          <li>• <strong>Contacto Oficial:</strong> <a href="mailto:resico-facil@outlook.com" style="color: #38BDF8;">resico-facil@outlook.com</a></li>
+        </ul>
+      </section>
+
+      <div style="border-top: 1px solid rgba(255,255,255,0.08); margin-top: 28px; padding-top: 16px; font-size: 0.79rem; color: #94A3B8; text-align: center;">
+        Última actualización: Enero de 2027 • RESICO Fácil Mx (<code>mx.resicofacil.app</code>).
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2027 RESICO Fácil Mx (<code>mx.resicofacil.app</code>). Plataforma privada e independiente; sin afiliación con el SAT ni la SHCP.</p>
+    <p style="margin-top: 8px;">
+      <a href="./index.html">Inicio / Portal Legal</a> ·
+      <a href="./privacy_policy.html">Aviso de Privacidad</a> ·
+      <a href="./terms_of_service.html">Términos y Condiciones</a> ·
+      <a href="./data_deletion.html">Eliminación de Datos</a>
+    </p>
+  </footer>
+
+</body>
+</html>

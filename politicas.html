@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Legal Unificado — RESICO Fácil Mx</title>
+  <meta name="description" content="Aviso de Privacidad Integral, Términos y Condiciones de Uso, Deslinde Gubernamental y Eliminación de Datos de RESICO Fácil Mx (mx.resicofacil.app) para Huawei AppGallery." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon-master.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <style>
+    :root {
+      --bg-dark: #030D08;
+      --card-bg: rgba(6, 30, 20, 0.85);
+      --card-border: rgba(52, 211, 153, 0.22);
+      --accent-green: #34D399;
+      --accent-blue: #38BDF8;
+      --accent-amber: #FBBF24;
+      --text-main: #F1F5F9;
+      --text-sub: #94A3B8;
+      --text-muted: #94A3B8;
+      --glass-glow: rgba(52, 211, 153, 0.12);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      background-image:
+        radial-gradient(circle at 15% 20%, rgba(16, 185, 129, 0.15) 0%, transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(56, 189, 248, 0.12) 0%, transparent 45%),
+        linear-gradient(180deg, #030D08 0%, #061A10 100%);
+      background-attachment: fixed;
+      color: var(--text-main);
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 60px;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 20px;
+    }
+
+    header {
+      background: rgba(3, 13, 8, 0.88);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+    .brand-icon-img {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1.5px solid rgba(56, 189, 248, 0.6);
+      background: #0284c7;
+      display: block;
+    }
+    .brand-text h1 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #FFF;
+      letter-spacing: -0.3px;
+      line-height: 1.2;
+    }
+    .brand-text span {
+      font-size: 0.74rem;
+      color: var(--accent-green);
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+    .header-nav {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .header-nav a {
+      color: #94A3B8;
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+    .header-nav a:hover {
+      color: #34D399;
+    }
+    .header-nav a.home-pill {
+      color: #34D399;
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      background: rgba(52, 211, 153, 0.12);
+      padding: 4px 10px;
+      border-radius: 9999px;
+    }
+
+    .tabs-nav {
+      display: flex;
+      gap: 8px;
+      background: rgba(0, 0, 0, 0.4);
+      padding: 6px;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      margin: 22px 0 20px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .tabs-nav::-webkit-scrollbar {
+      display: none;
+    }
+    .tab-btn {
+      flex: 1;
+      min-width: 155px;
+      padding: 10px 14px;
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-sub);
+      font-size: 0.84rem;
+      font-weight: 700;
+      font-family: inherit;
+      border-radius: 10px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .tab-btn:hover {
+      color: #FFF;
+      background: rgba(255, 255, 255, 0.05);
+    }
+    .tab-btn.active {
+      background: rgba(16, 185, 129, 0.18);
+      border-color: rgba(52, 211, 153, 0.45);
+      color: #34D399;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1.5px solid var(--card-border);
+      border-radius: 20px;
+      padding: 30px 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 30px var(--glass-glow);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      margin-bottom: 24px;
+    }
+    @media (max-width: 640px) {
+      .card {
+        padding: 20px 16px;
+        border-radius: 16px;
+      }
+    }
+
+    .disclaimer-box {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1.5px solid rgba(245, 158, 11, 0.35);
+      border-left: 5px solid var(--accent-amber);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+    }
+    .disclaimer-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--accent-amber);
+      font-weight: 800;
+      font-size: 0.92rem;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .disclaimer-body {
+      font-size: 0.88rem;
+      color: #F8FAFC;
+      line-height: 1.6;
+    }
+
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 20px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .badge-sat {
+      background: rgba(56, 189, 248, 0.15);
+      color: #38BDF8;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+    .badge-zk {
+      background: rgba(52, 211, 153, 0.15);
+      color: #34D399;
+      border: 1px solid rgba(52, 211, 153, 0.35);
+    }
+
+    h2.section-header {
+      font-size: 1.55rem;
+      font-weight: 900;
+      color: #FFF;
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+    .section-lead {
+      font-size: 0.94rem;
+      color: #CBD5E1;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+    .zk-box {
+      background: rgba(16, 185, 129, 0.08);
+      border: 1.5px solid rgba(52, 211, 153, 0.3);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 16px 0;
+    }
+    .zk-box strong {
+      color: var(--accent-green);
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+    }
+
+    .acc-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 20px 0 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .acc-count {
+      font-size: 0.82rem;
+      color: var(--accent-blue);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .acc-actions {
+      display: flex;
+      gap: 8px;
+    }
+    .acc-btn {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #CBD5E1;
+      padding: 5px 12px;
+      border-radius: 8px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .acc-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .acc-item {
+      background: rgba(4, 20, 14, 0.65);
+      border: 1.5px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .acc-item.active {
+      border-color: var(--accent-green);
+      background: rgba(6, 36, 24, 0.9);
+    }
+    .acc-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 18px;
+      cursor: pointer;
+      user-select: none;
+      gap: 12px;
+    }
+    .acc-header-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1;
+    }
+    .acc-num {
+      width: 26px;
+      height: 26px;
+      background: rgba(52, 211, 153, 0.15);
+      color: var(--accent-green);
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      border-radius: 8px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .acc-title {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: #FFF;
+      line-height: 1.35;
+    }
+    .acc-chevron {
+      width: 18px;
+      height: 18px;
+      color: var(--text-sub);
+      transition: transform 0.25s ease;
+      flex-shrink: 0;
+    }
+    .acc-item.active .acc-chevron {
+      transform: rotate(180deg);
+      color: var(--accent-green);
+    }
+    .acc-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+    .acc-item.active .acc-body {
+      max-height: 2000px;
+    }
+    .acc-content {
+      padding: 0 18px 18px 56px;
+      font-size: 0.89rem;
+      color: #CBD5E1;
+      line-height: 1.65;
+    }
+    @media (max-width: 640px) {
+      .acc-content {
+        padding: 0 14px 14px 14px;
+      }
+    }
+    .acc-content p {
+      margin-bottom: 10px;
+    }
+    .acc-content p:last-child {
+      margin-bottom: 0;
+    }
+    .acc-content ul, .acc-content ol {
+      margin: 8px 0 12px 20px;
+    }
+    .acc-content li {
+      margin-bottom: 6px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background: rgba(56, 189, 248, 0.14);
+      color: #BAE6FD;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 0.83rem;
+    }
+
+    .contact-card {
+      background: rgba(56, 189, 248, 0.08);
+      border: 1.5px solid rgba(56, 189, 248, 0.3);
+      border-radius: 14px;
+      padding: 20px;
+      margin-top: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .email-btn {
+      background: var(--accent-blue);
+      color: #030D08;
+      font-weight: 800;
+      font-size: 0.84rem;
+      padding: 10px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    footer {
+      max-width: 960px;
+      margin: 30px auto 0;
+      padding: 24px 20px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+    footer a {
+      color: var(--accent-green);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .tab-section {
+      display: none;
+    }
+    .tab-section.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="./index.html" class="brand">
+        <img
+          src="./icons/logo-brand.png"
+          alt="Logo RESICO Fácil Mx"
+          class="brand-icon-img"
+          onerror="this.onerror=null;this.src='./icons/icon-master.svg';"
+        />
+        <div class="brand-text">
+          <h1>RESICO Fácil Mx</h1>
+          <span>PORTAL LEGAL UNIFICADO • HUAWEI APPGALLERY</span>
+        </div>
+      </a>
+
+      <nav class="header-nav" aria-label="Páginas individuales">
+        <a href="./index.html" class="home-pill">Inicio / Portal Legal</a>
+        <a href="./privacy_policy.html">Privacidad</a>
+        <a href="./terms_of_service.html">Términos</a>
+        <a href="./data_deletion.html">Eliminación</a>
+        <a href="./support.html">Soporte</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <aside class="disclaimer-box" role="alert">
+      <div class="disclaimer-header">
+        <span>⚠️ Declaración y Deslinde de Afiliación Gubernamental Oficial</span>
+      </div>
+      <div class="disclaimer-body">
+        <strong>RESICO Fácil Mx (<code>mx.resicofacil.app</code>)</strong> es un software de cálculo y organización fiscal de carácter estrictamente <strong>privado, tecnológico e independiente</strong>.
+        <br /><br />
+        <strong>NO representa, NO está patrocinado, NO está avalado ni forma parte del Servicio de Administración Tributaria (SAT), de la Secretaría de Hacienda y Crédito Público (SHCP) ni de ninguna entidad gubernamental de los Estados Unidos Mexicanos.</strong>
+        Los cálculos auxiliares de ISR e IVA toman como referencia pública las disposiciones vigentes consultables en
+        <a href="https://www.sat.gob.mx" target="_blank" rel="noopener noreferrer" style="color: #FBBF24; text-decoration: underline;">sat.gob.mx</a> y
+        <a href="https://www.diputados.gob.mx/LeyesBiblio/" target="_blank" rel="noopener noreferrer" style="color: #FBBF24; text-decoration: underline;">diputados.gob.mx/LeyesBiblio</a>.
+        Para la presentación formal de declaraciones, acuses y pagos, acuda directamente al portal oficial del SAT.
+      </div>
+    </aside>
+
+    <nav class="tabs-nav" aria-label="Secciones Legales">
+      <button type="button" class="tab-btn active" id="tabBtnPrivacidad" onclick="switchLegalTab('privacidad')">
+        <span>🛡️ Aviso de Privacidad</span>
+      </button>
+      <button type="button" class="tab-btn" id="tabBtnTerminos" onclick="switchLegalTab('terminos')">
+        <span>📜 Términos y Condiciones</span>
+      </button>
+      <button type="button" class="tab-btn" id="tabBtnEliminacion" onclick="switchLegalTab('eliminacion')">
+        <span>🗑️ Eliminación de Datos</span>
+      </button>
+      <button type="button" class="tab-btn" id="tabBtnContacto" onclick="switchLegalTab('contacto')">
+        <span>✉️ Contacto &amp; ARCO</span>
+      </button>
+    </nav>
+
+    <!-- SECCIÓN 1: AVISO DE PRIVACIDAD -->
+    <section class="tab-section active" id="secPrivacidad">
+      <article class="card">
+        <span class="badge badge-zk" style="margin-bottom: 12px;">Cumplimiento LFPDPPP (México) &amp; Huawei AppGallery Connect</span>
+        <h2 class="section-header">Aviso de Privacidad Integral</h2>
+        <p class="section-lead">
+          En estricto apego a la <strong>Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP)</strong> y los lineamientos de la <strong>Secretaría Anticorrupción y Buen Gobierno</strong>, se emite el presente Aviso aplicable a <strong>RESICO Fácil Mx (<code>mx.resicofacil.app</code>)</strong>.
+          <a href="./privacy_policy.html" style="color: #38BDF8; font-weight: 700;">Ver documento completo independiente ➔</a>
+        </p>
+
+        <div class="zk-box">
+          <strong>🔒 COMPROMISO VINCULANTE: ARQUITECTURA ZERO-KNOWLEDGE</strong>
+          <p style="font-size: 0.88rem; color: #E2E8F0; margin: 0;">
+            Los archivos XML de facturas electrónicas (CFDI 4.0 y 3.3), RFCs, importes y cálculos se procesan única y exclusivamente dentro de la memoria y almacenamiento local de su dispositivo. Ningún comprobante fiscal es transmitido ni almacenado en servidores remotos propios.
+          </p>
+        </div>
+
+        <div class="acc-toolbar">
+          <div class="acc-count"><span>8 Puntos Clave de Privacidad y Protección de Datos</span></div>
+          <div class="acc-actions">
+            <button type="button" class="acc-btn" onclick="toggleAccordionGroup('secPrivacidad', true)">📂 Expandir Todo</button>
+            <button type="button" class="acc-btn" onclick="toggleAccordionGroup('secPrivacidad', false)">📁 Colapsar Todo</button>
+          </div>
+        </div>
+
+        <div class="acc-list">
+          <div class="acc-item active" id="privPunto1">
+            <div class="acc-header" onclick="toggleAcc('privPunto1')">
+              <div class="acc-header-left">
+                <span class="acc-num">01</span>
+                <span class="acc-title">Identidad y Domicilio del Responsable</span>
+              </div>
+              <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="acc-body">
+              <div class="acc-content">
+                <p>
+                  El responsable tecnológico de la aplicación <strong>RESICO Fácil Mx</strong> (<code>mx.resicofacil.app</code>) es el desarrollador independiente <strong>Betoles</strong>, con sede técnica y legal en los Estados Unidos Mexicanos y correo oficial de atención: <a href="mailto:resico-facil@outlook.com" style="color: #38BDF8; font-weight: 700;">resico-facil@outlook.com</a>.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item active" id="privPunto2">
+            <div class="acc-header" onclick="toggleAcc('privPunto2')">
+              <div class="acc-header-left">
+                <span class="acc-num">02</span>
+                <span class="acc-title">Datos Fiscales Procesados Localmente y Prohibición de CIEC / e.firma</span>
+              </div>
+              <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="acc-body">
+              <div class="acc-content">
+                <p>La aplicación lee exclusivamente los CFDI XML que el usuario selecciona voluntariamente (RFC, razón social, UUID, fechas, subtotales, IVA, retenciones y claves SAT).</p>
+                <p><strong>PROHIBICIÓN EXPRESA:</strong> Nunca se solicitan, procesan ni almacenan claves privadas de e.firma (<code>.key</code>, <code>.cer</code>), CSD ni contraseñas del SAT (CIEC).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item active" id="privPunto3">
+            <div class="acc-header" onclick="toggleAcc('privPunto3')">
+              <div class="acc-header-left">
+                <span class="acc-num">03</span>
+                <span class="acc-title">Finalidades Primarias (100% Locales y Sin Publicidad)</span>
+              </div>
+              <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="acc-body">
+              <div class="acc-content">
+                <p>Cálculo auxiliar de ISR (Art. 113-E LISR) e IVA, monitoreo del tope de $5,000,000 MXN y exportación de cédulas locales en Excel/PDF. No existe publicidad dirigida, perfilamiento ni SDKs de rastreo.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item active" id="privPunto4">
+            <div class="acc-header" onclick="toggleAcc('privPunto4')">
+              <div class="acc-header-left">
+                <span class="acc-num">04</span>
+                <span class="acc-title">Pagos mediante Huawei AppGallery (HMS Core IAP)</span>
+              </div>
+              <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="acc-body">
+              <div class="acc-content">
+                <p>Las suscripciones PRO se procesan exclusivamente a través de <strong>Huawei In-App Purchases (HMS Core IAP)</strong>. El desarrollador nunca recaba ni almacena tarjetas bancarias, CVV ni cuentas CLABE.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item active" id="privPunto5">
+            <div class="acc-header" onclick="toggleAcc('privPunto5')">
+              <div class="acc-header-left">
+                <span class="acc-num">05</span>
+                <span class="acc-title">Cero Venta o Transferencia de Datos</span>
+              </div>
+              <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="acc-body">
+              <div class="acc-content">
+                <p>RESICO Fácil Mx no vende, alquila, cede ni transfiere datos personales o fiscales a ningún tercero.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item active" id="privPunto6">
+            <div class="acc-header" onclick="toggleAcc('privPunto6')">
+              <div class="acc-header-left">
+                <span class="acc-num">06</span>
+                <span class="acc-title">Almacenamiento Local Sandbox y Permisos</span>
+              </div>
+              <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="acc-body">
+              <div class="acc-content">
+                <p>La base local usa IndexedDB y LocalStorage aislados en el sandbox del dispositivo con <code>allowBackup="false"</code>. La lectura de XML/ZIP usa únicamente el selector manual del sistema (SAF).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item active" id="privPunto7">
+            <div class="acc-header" onclick="toggleAcc('privPunto7')">
+              <div class="acc-header-left">
+                <span class="acc-num">07</span>
+                <span class="acc-title">Ejercicio de Derechos ARCO (LFPDPPP)</span>
+              </div>
+              <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="acc-body">
+              <div class="acc-content">
+                <p>Puede ejercer el borrado local inmediato en la app o enviar solicitudes formales ARCO respecto a correspondencia de soporte a <a href="mailto:resico-facil@outlook.com" style="color: #38BDF8;">resico-facil@outlook.com</a> (respuesta en máximo 20 días hábiles).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item active" id="privPunto8">
+            <div class="acc-header" onclick="toggleAcc('privPunto8')">
+              <div class="acc-header-left">
+                <span class="acc-num">08</span>
+                <span class="acc-title">Edad Mínima (18+) y Vigencia</span>
+              </div>
+              <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="acc-body">
+              <div class="acc-content">
+                <p>Servicio dirigido exclusivamente a mayores de 18 años en México. Actualizado en Enero de 2027.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- SECCIÓN 2: TÉRMINOS Y CONDICIONES -->
+    <section class="tab-section" id="secTerminos">
+      <article class="card">
+        <span class="badge badge-sat" style="margin-bottom: 12px;">Marco Jurídico Contractual y Licencia de Software</span>
+        <h2 class="section-header">Términos y Condiciones de Uso</h2>
+        <p class="section-lead">
+          Resumen ejecutivo de los términos aplicables a <strong>RESICO Fácil Mx</strong>.
+          <a href="./terms_of_service.html" style="color: #34D399; font-weight: 700;">Leer las 20 cláusulas completas aquí ➔</a>
+        </p>
+
+        <div class="acc-list">
+          <div class="acc-item active" id="termPunto1">
+            <div class="acc-header" onclick="toggleAcc('termPunto1')">
+              <div class="acc-header-left">
+                <span class="acc-num">01</span>
+                <span class="acc-title">Herramienta Tecnológica Auxiliar (No Asesoría ni Entidad Oficial)</span>
+              </div>
+              <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="acc-body">
+              <div class="acc-content">
+                <p>RESICO Fácil Mx es una calculadora y organizador local de comprobantes fiscales. No sustituye asesoría contable ni las plataformas oficiales del SAT (<a href="https://www.sat.gob.mx" target="_blank" rel="noopener noreferrer" style="color: #FBBF24;">sat.gob.mx</a>).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item active" id="termPunto2">
+            <div class="acc-header" onclick="toggleAcc('termPunto2')">
+              <div class="acc-header-left">
+                <span class="acc-num">02</span>
+                <span class="acc-title">Responsabilidad del Contribuyente y Prohibición de CIEC/e.firma</span>
+              </div>
+              <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="acc-body">
+              <div class="acc-content">
+                <p>El contribuyente es responsable de verificar sus cifras antes de declarar ante el SAT, así como de la licitud y vigencia de sus XML. Nunca ingrese contraseñas del SAT o archivos de e.firma.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item active" id="termPunto3">
+            <div class="acc-header" onclick="toggleAcc('termPunto3')">
+              <div class="acc-header-left">
+                <span class="acc-num">03</span>
+                <span class="acc-title">Suscripciones Huawei IAP, Cancelación y Reembolsos (30 Días)</span>
+              </div>
+              <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="acc-body">
+              <div class="acc-content">
+                <p>Planes auto-renovables mediante HMS Core IAP: <code>resico_pro_mensual</code> ($50.00 MXN/mes) y <code>resico_pro_anual</code> ($199.00 MXN/año). Cancelación en HUAWEI ID &gt; Pagos y compras &gt; Suscripciones. Garantía de satisfacción de 30 días vía <a href="mailto:resico-facil@outlook.com" style="color: #34D399;">resico-facil@outlook.com</a>.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item active" id="termPunto4">
+            <div class="acc-header" onclick="toggleAcc('termPunto4')">
+              <div class="acc-header-left">
+                <span class="acc-num">04</span>
+                <span class="acc-title">Propiedad Intelectual y Límite de Responsabilidad</span>
+              </div>
+              <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="acc-body">
+              <div class="acc-content">
+                <p>Código, marca, diseño y algoritmos protegidos bajo LFPPI y LFDA. Software provisto "tal cual" (<em>As Is</em>) con tope de responsabilidad equivalente al monto pagado en los últimos 12 meses.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item active" id="termPunto5">
+            <div class="acc-header" onclick="toggleAcc('termPunto5')">
+              <div class="acc-header-left">
+                <span class="acc-num">05</span>
+                <span class="acc-title">Jurisdicción y Ley Aplicable</span>
+              </div>
+              <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="acc-body">
+              <div class="acc-content">
+                <p>Regido por las leyes federales de los Estados Unidos Mexicanos y la jurisdicción de los tribunales competentes de la Ciudad de México.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- SECCIÓN 3: ELIMINACIÓN DE DATOS -->
+    <section class="tab-section" id="secEliminacion">
+      <article class="card">
+        <span class="badge badge-zk" style="margin-bottom: 12px;">Huawei AppGallery User Data Deletion Policy</span>
+        <h2 class="section-header">Política y Procedimiento de Eliminación de Datos</h2>
+        <p class="section-lead">
+          <a href="./data_deletion.html" style="color: #38BDF8; font-weight: 700;">Ver guía dedicada de Eliminación de Datos ➔</a>
+        </p>
+
+        <div class="zk-box">
+          <strong>💡 ALMACENAMIENTO EXCLUSIVAMENTE LOCAL</strong>
+          <p style="font-size: 0.88rem; color: #F1F5F9; margin: 0;">
+            RESICO Fácil Mx no almacena sus facturas en servidores propios. Usted puede eliminar una factura individual en la pestaña Facturas, limpiar el mes con <em>"Nuevo Mes / Limpiar"</em>, o purgar el 100% desde <strong>Ajustes &gt; Aplicaciones &gt; RESICO Fácil Mx &gt; Almacenamiento &gt; Borrar datos</strong> o desinstalando la aplicación.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- SECCIÓN 4: CONTACTO Y ARCO -->
+    <section class="tab-section" id="secContacto">
+      <article class="card">
+        <span class="badge badge-sat" style="margin-bottom: 12px;">Atención a Usuarios &amp; Derechos ARCO</span>
+        <h2 class="section-header">Canal Oficial de Contacto y Soporte</h2>
+        <p class="section-lead">
+          <a href="./support.html" style="color: #34D399; font-weight: 700;">Abrir Centro de Soporte y FAQ ➔</a>
+        </p>
+
+        <div class="contact-card">
+          <div>
+            <h3 style="color: #FFF; font-size: 1rem; margin-bottom: 4px;">Equipo de Desarrollo y Privacidad</h3>
+            <p style="font-size: 0.85rem; color: #CBD5E1;">Lunes a Viernes de 9:00 a 18:00 hrs (Centro de México)</p>
+            <p style="margin-top: 6px; font-weight: 800; color: #FFF;"><code>resico-facil@outlook.com</code></p>
+          </div>
+          <a href="mailto:resico-facil@outlook.com?subject=Consulta%20RESICO%20Facil%20Mx" class="email-btn">
+            <span>✉️ Enviar Correo Oficial</span>
+          </a>
+        </div>
+      </article>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2027 RESICO Fácil Mx (<code>mx.resicofacil.app</code>). Software privado e independiente; sin afiliación con el SAT ni la SHCP.</p>
+    <p style="margin-top: 8px;">
+      <a href="./index.html">Inicio / Portal Legal</a> ·
+      <a href="./privacy_policy.html">Privacidad</a> ·
+      <a href="./terms_of_service.html">Términos</a> ·
+      <a href="./data_deletion.html">Eliminación de Datos</a> ·
+      <a href="./support.html">Soporte</a>
+    </p>
+  </footer>
+
+  <script>
+    function switchLegalTab(tabId) {
+      document.querySelectorAll('.tab-btn').forEach(function (b) { b.classList.remove('active'); });
+      document.querySelectorAll('.tab-section').forEach(function (s) { s.classList.remove('active'); });
+
+      const cap = tabId.charAt(0).toUpperCase() + tabId.slice(1);
+      const targetBtn = document.getElementById('tabBtn' + cap);
+      const targetSec = document.getElementById('sec' + cap);
+      if (targetBtn) targetBtn.classList.add('active');
+      if (targetSec) targetSec.classList.add('active');
+
+      if (history.replaceState) {
+        history.replaceState(null, null, '#' + tabId);
+      }
+    }
+
+    function toggleAcc(itemId) {
+      const item = document.getElementById(itemId);
+      if (!item) return;
+      item.classList.toggle('active');
+    }
+
+    function toggleAccordionGroup(secId, expand) {
+      const sec = document.getElementById(secId);
+      if (!sec) return;
+      sec.querySelectorAll('.acc-item').forEach(function (item) {
+        if (expand) item.classList.add('active');
+        else item.classList.remove('active');
+      });
+    }
+
+    window.addEventListener('DOMContentLoaded', function () {
+      const hash = (window.location.hash || '').replace('#', '').toLowerCase();
+      if (hash && ['privacidad', 'terminos', 'eliminacion', 'contacto'].includes(hash)) {
+        switchLegalTab(hash);
+      }
+    });
+  </script>
+</body>
+</html>
